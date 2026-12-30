@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bazaltix Foundation</title>
+<link rel="icon" href="ui/icons/crm.svg">
+<link rel="stylesheet" href="ui/bazaltix.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0}
+main{width:min(1120px,93%);margin:38px auto}
+header,.row,.brand{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header,.row{justify-content:space-between}
+h1,h2,p{margin:0}
+h1{font-size:clamp(23px,3vw,34px);letter-spacing:-.04em}
+h2{font-size:21px}
+small{font-size:13px}
+#catalog{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:26px 0}
+#catalog button{text-align:left;display:flex;align-items:center;gap:10px;padding:13px}
+#catalog button[aria-pressed=true]{border-color:var(--bz-accent);background:var(--bz-tint);box-shadow:inset 0 -3px var(--bz-accent)}
+#catalog img{width:26px}
+#frame{display:grid;grid-template-columns:270px 1fr;padding:0;overflow:hidden}
+aside{padding:26px 18px;border-right:1px solid var(--bz-line)}
+.brand{gap:10px;flex-wrap:nowrap}
+.brand img{width:40px}
+.brand b{display:block}
+nav{display:grid;gap:6px;margin:26px 0}
+nav button{text-align:left}
+.content{padding:32px;background:var(--bz-bg);min-height:370px}
+.content article{margin-top:22px}
+.content p{margin:8px 0 16px}
+#status{font-size:14px}
+#hex{display:flex;align-items:center;gap:8px}
+#hex:before{content:'';background:var(--bz-accent);width:14px;height:14px;border-radius:4px}
+footer{font-size:14px;margin-top:18px}
+@media(max-width:900px){#catalog{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:680px){
+ #catalog{grid-template-columns:repeat(2,1fr);gap:6px}
+ #catalog button{padding:8px;font-size:14px}
+ #frame{display:block}
+ aside{border:0}
+ .content,aside,.content article{padding:16px}
+ nav{margin:14px 0;display:flex;flex-wrap:wrap}
+ nav button{padding:8px;font-size:14px}
+ .content{min-height:0}
+}
+</style>
+</head>
+<body data-bz="crm" data-theme="dark">
+<main>
+<header>
+<div><small class="bz-muted">BAZALTIX FOUNDATION · 0.1.0</small><h1>Оформление приложений</h1></div>
+<button id="theme" class="bz-button">Светлая тема</button>
+</header>
+<div id="catalog" role="group" aria-label="Продукт"></div>
+<div class="bz-card" id="frame">
+<aside>
+<div class="brand"><img id="icon" alt=""><div><b id="brand"></b><small class="bz-muted" id="purpose"></small></div></div>
+<nav aria-label="Разделы примера">
+<button class="bz-button bz-active" aria-current="page">Интеграции</button>
+<button class="bz-button">О приложении</button>
+</nav>
+<code id="hex"></code>
+</aside>
+<section class="content" aria-live="polite">
+<h2 id="heading">Интеграции</h2>
+<article class="bz-card" id="connection">
+<div class="row"><strong id="partner"></strong><span id="status"></span></div>
+<p class="bz-muted" id="description"></p>
+<button class="bz-button bz-primary" id="connect"></button>
+</article>
+<article class="bz-card" id="about" hidden>
+<strong id="name"></strong>
+<p class="bz-muted">У каждого продукта своя установка и свои данные. Связи с другими приложениями можно отключить в любой момент.</p>
+</article>
+</section>
+</div>
+<footer class="bz-muted">Локальный макет. Подключение имитируется только в этой вкладке. Сетевые запросы и ключи не используются.</footer>
+</main>
+<script src="ui/catalog.js"></script>
+<script>
+const catalog = window.BazaltixCatalog
+const get = id => document.getElementById(id)
+const connected = new Set()
+const labels = {
+ crm:['docs','Создавайте акты и договоры по данным заказа.'],
+ cms:['crm','Передавайте заявки с сайта в очередь заказов.'],
+ forms:['desk','Создавайте обращения из ответов формы.'],
+ docs:['crm','Заполняйте шаблоны данными из заказов.'],
+ desk:['crm','Связывайте обращения с карточками клиентов.'],
+ analytics:['cms','Получайте события с сайта.'],
+ portal:['docs','Показывайте клиенту его документы.'],
+ monitor:['desk','Создавайте обращение при сбое сервиса.'],
+ hub:['crm','Проверяйте состояние установленной CRM.'],
+ flow:['forms','Запускайте сценарий после отправки формы.']
+}
+function render(key){
+ const [title,color,purpose] = catalog[key]
+ document.body.dataset.bz = key
+ document.title = 'Bazaltix '+title+' · Foundation'
+ get('brand').textContent = get('name').textContent = 'Bazaltix '+title
+ get('purpose').textContent = purpose
+ get('hex').textContent = color
+ get('icon').src = document.querySelector('link[rel=icon]').href = 'ui/icons/'+key+'.svg'
+ for(const button of get('catalog').children) button.setAttribute('aria-pressed',String(button.value===key))
+ const [partner,description] = labels[key]
+ get('partner').textContent = 'Bazaltix '+catalog[partner][0]
+ get('description').textContent = description
+ const active = connected.has(key)
+ get('status').className = active?'bz-success':'bz-muted'
+ get('status').textContent = active?'✓ Подключено':'Не подключено'
+ get('connect').textContent = active?'Отключить':'Подключить'
+}
+for(const [key,[title]] of Object.entries(catalog)){
+ const button=document.createElement('button')
+ const img=document.createElement('img')
+ img.src='ui/icons/'+key+'.svg'
+ img.alt=''
+ button.value=key
+ button.className='bz-button'
+ button.append(img,title)
+ button.onclick=()=>render(key)
+ get('catalog').append(button)
+}
+get('theme').onclick=()=>{
+ const light=document.body.dataset.theme==='dark'
+ document.body.dataset.theme=light?'light':'dark'
+ get('theme').textContent=light?'Тёмная тема':'Светлая тема'
+}
+get('connect').onclick=()=>{
+ const key=document.body.dataset.bz
+ if(connected.has(key))connected.delete(key)
+ else connected.add(key)
+ render(key)
+}
+const tabs=document.querySelectorAll('nav button')
+tabs.forEach((tab,i)=>tab.onclick=()=>{
+ tabs.forEach(b=>{b.classList.remove('bz-active');b.removeAttribute('aria-current')})
+ tab.classList.add('bz-active')
+ tab.setAttribute('aria-current','page')
+ get('heading').textContent=tab.textContent
+ get('connection').hidden=i!==0
+ get('about').hidden=i!==1
+})
+render('crm')
+</script>
+</body>
+</html>

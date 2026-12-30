@@ -1,0 +1,17 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"Bazaltix CRM 1.0.0 POST /api/cms/requests",
+  "type":"object",
+  "additionalProperties":false,
+  "required":["id","created","expires","name","phone","message","form","path"],
+  "properties":{
+    "id":{"type":"string","pattern":"^[a-f0-9]{16}$","maxLength":16},
+    "created":{"type":"integer","minimum":1},
+    "expires":{"type":"integer","minimum":1},
+    "name":{"type":"string","maxLength":100},
+    "phone":{"type":"string","maxLength":30,"pattern":"^\\+?[0-9 ()-]{10,30}$"},
+    "message":{"type":"string","maxLength":500},
+    "form":{"type":"string","maxLength":300},
+    "path":{"type":"string","maxLength":1500}
+  }
+}

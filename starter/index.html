@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bazaltix Sample</title>
+  <link rel="icon" href="../ui/icons/hub.svg">
+  <link rel="stylesheet" href="../ui/bazaltix.css">
+</head>
+<body data-bz="hub" data-theme="light">
+  <main class="bz-card" style="max-width:38rem;margin:10vh auto">
+    <h1>Bazaltix Sample</h1>
+    <p class="bz-muted">Автономное приложение · 0.1.0</p>
+    <button class="bz-button bz-primary" id="switch">Сменить тему</button>
+  </main>
+  <script>
+    document.getElementById('switch').onclick = () => {
+      const config = document.body.dataset
+      config.theme = config.theme === 'light' ? 'dark' : 'light'
+    }
+  </script>
+</body>
+</html>
