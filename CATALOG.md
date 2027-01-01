@@ -19,7 +19,7 @@ Each application has its own release cycle. Foundation supplies shared design as
 | <img src="ui/icons/monitor.svg" alt="Monitor" width="28"> | [Monitor](https://github.com/pvtarget-glitch/Bazaltix-Monitor) | Доступность сервисов / Uptime monitoring | [Preview](https://github.com/pvtarget-glitch/Bazaltix-Monitor/blob/main/ROADMAP.md) |
 | <img src="ui/icons/hub.svg" alt="Hub" width="28"> | [Hub](https://github.com/pvtarget-glitch/Bazaltix-Hub) | Управление приложениями / Application management | [Preview](https://github.com/pvtarget-glitch/Bazaltix-Hub/blob/main/ROADMAP.md) |
 | <img src="ui/icons/flow.svg" alt="Flow" width="28"> | [Flow](https://github.com/pvtarget-glitch/Bazaltix-Flow) | Автоматизация / Workflow automation | [Preview](https://github.com/pvtarget-glitch/Bazaltix-Flow/blob/main/ROADMAP.md) |
-| <img src="ui/icons/notify.svg" alt="Notify" width="28"> | [Notify](https://github.com/pvtarget-glitch/Bazaltix-Notify) | Уведомления Telegram и SMTP / Notification routing | [Preview 0.1.0](https://github.com/pvtarget-glitch/Bazaltix-Notify/blob/main/ROADMAP.md) |
+| <img src="ui/icons/notify.svg" alt="Notify" width="28"> | [Notify](https://github.com/pvtarget-glitch/Bazaltix-Notify) | Уведомления Telegram и SMTP / Notification routing | [Preview 0.2.0](https://github.com/pvtarget-glitch/Bazaltix-Notify/blob/main/ROADMAP.md) |
 
 **Planned** означает, что опубликована концепция и пока нет установочной версии. Monitor ожидает отдельной оценки. Статусы обновляются вручную.
 
