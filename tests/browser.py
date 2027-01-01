@@ -12,7 +12,7 @@ with sync_playwright() as pw:
     page.on("pageerror", lambda e: errors.append(str(e)))
     page.on("request", lambda r: errors.append(r.url) if r.url.startswith("http") else None)
     page.goto((root / "index.html").as_uri())
-    assert page.locator("#catalog button").count() == 10
+    assert page.locator("#catalog button").count() == 11
     for width in (360, 1280):
         page.set_viewport_size({"width":width,"height":820})
         for theme in ("dark","light"):
@@ -38,4 +38,4 @@ with sync_playwright() as pw:
     assert page.locator("body").get_attribute("data-theme")=="dark"
     assert not errors,errors
     browser.close()
-    print("40 combinations and starter passed")
+    print("44 combinations and starter passed")

@@ -7,7 +7,7 @@ from tools.validate import validate
 
 class Foundation(unittest.TestCase):
     def test_identity(self):
-        self.assertEqual(len(PRODUCTS), 10)
+        self.assertEqual(len(PRODUCTS), 11)
         self.assertEqual(len({v[1] for v in PRODUCTS.values()}), len(PRODUCTS))
         for path, content in assets():
             self.assertEqual((ROOT / path).read_text(), content)

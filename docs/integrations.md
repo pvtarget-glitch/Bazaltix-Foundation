@@ -68,3 +68,13 @@
 - [ ] Данные разных организаций изолированы.
 - [ ] При отключении связи клиент и заказ остаются доступны в CRM.
 - [ ] Переключение с Python-моста на встроенный отправитель проверено на копии данных.
+
+## Notify
+
+[Notify 0.1.0](https://github.com/pvtarget-glitch/Bazaltix-Notify) работает автономно на 127.0.0.1:8170. Flow 0.5.0 публикует notify.send.v1, Notify принимает этот тип запроса. Hub 0.15.0 с агентом настраивает пару Flow → Notify. Общий вход подключается отдельно.
+
+- Для Forms и Desk выберите источник в Flow, затем добавьте действие Notify. В Notify используйте источник Flow и имя события из действия, например ticket.created. Другие приложения могут отправлять запросы от собственного источника через API.
+- POST /api/v1/send требует Bearer и Idempotency-Key. Поля JSON — event, title и message. Код 202 подтверждает постановку в очередь, 409 означает отсутствие маршрута. GET /api/v1/check проверяет ключ без отправки.
+- Прямые интеграции с Telegram продолжают работать независимо. При настройке двух параллельных маршрутов возможны два сообщения.
+
+[English API example and setup](https://github.com/pvtarget-glitch/Bazaltix-Notify#english). Flow can queue notifications for multiple Telegram topics and SMTP recipients. Hub is optional.

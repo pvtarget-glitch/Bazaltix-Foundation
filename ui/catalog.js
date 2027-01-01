@@ -48,5 +48,10 @@ window.BazaltixCatalog = {
     "Flow",
     "#D97757",
     "Автоматизация"
+  ],
+  "notify": [
+    "Notify",
+    "#F59E0B",
+    "Доставка уведомлений"
   ]
 };

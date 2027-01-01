@@ -2,7 +2,7 @@
 
 [Foundation](README.md) · [Дорожная карта / Roadmap](ROADMAP.md) · [Интеграции / Integrations](docs/integrations.md)
 
-Каждое приложение можно развивать и выпускать независимо. Foundation содержит общие компоненты для разработчиков. Hub задуман как дополнительный инструмент администрирования. Для самостоятельной установки продуктов он не требуется.
+Каждое приложение можно развивать и выпускать независимо. Foundation содержит общие компоненты для разработчиков. Hub работает как дополнительный инструмент администрирования. Для самостоятельной установки продуктов он не требуется.
 
 Each application has its own release cycle. Foundation supplies shared design assets and integration contracts. Hub is optional.
 
@@ -10,15 +10,16 @@ Each application has its own release cycle. Foundation supplies shared design as
 | --- | --- | --- | --- |
 | — | [Foundation](https://github.com/pvtarget-glitch/Bazaltix-Foundation) | Компоненты и контракты / UI and contracts | Developer kit · 0.1.0 |
 | <img src="ui/icons/cms.svg" alt="CMS" width="28"> | [CMS](https://github.com/pvtarget-glitch/Bazaltix-CMS) | Сайты и публикации / Websites and publishing | Версия / Version 2.14.3 |
-| <img src="ui/icons/crm.svg" alt="CRM" width="28"> | [CRM](https://github.com/pvtarget-glitch/Bazaltix-CRM) | Клиенты и заказы / Customers and orders | [Stable 1.0.0](https://github.com/pvtarget-glitch/Bazaltix-CRM/releases/tag/v1.0.0) · main 1.1.0-alpha.1 |
-| <img src="ui/icons/forms.svg" alt="Forms" width="28"> | [Forms](https://github.com/pvtarget-glitch/Bazaltix-Forms) | Формы и ответы / Forms and surveys | [Planned](https://github.com/pvtarget-glitch/Bazaltix-Forms/blob/main/ROADMAP.md) |
-| <img src="ui/icons/docs.svg" alt="Docs" width="28"> | [Docs](https://github.com/pvtarget-glitch/Bazaltix-Docs) | Документы и шаблоны / Document generation | [Planned](https://github.com/pvtarget-glitch/Bazaltix-Docs/blob/main/ROADMAP.md) |
-| <img src="ui/icons/desk.svg" alt="Desk" width="28"> | [Desk](https://github.com/pvtarget-glitch/Bazaltix-Desk) | Поддержка клиентов / Customer support | [Planned](https://github.com/pvtarget-glitch/Bazaltix-Desk/blob/main/ROADMAP.md) |
-| <img src="ui/icons/portal.svg" alt="Portal" width="28"> | [Portal](https://github.com/pvtarget-glitch/Bazaltix-Portal) | Кабинет клиента / Client workspace | [Planned](https://github.com/pvtarget-glitch/Bazaltix-Portal/blob/main/ROADMAP.md) |
-| <img src="ui/icons/analytics.svg" alt="Analytics" width="28"> | [Analytics](https://github.com/pvtarget-glitch/Bazaltix-Analytics) | Аналитика сайтов / Web analytics | [Planned](https://github.com/pvtarget-glitch/Bazaltix-Analytics/blob/main/ROADMAP.md) |
-| <img src="ui/icons/monitor.svg" alt="Monitor" width="28"> | [Monitor](https://github.com/pvtarget-glitch/Bazaltix-Monitor) | Доступность сервисов / Uptime monitoring | [Planned](https://github.com/pvtarget-glitch/Bazaltix-Monitor/blob/main/ROADMAP.md) |
-| <img src="ui/icons/hub.svg" alt="Hub" width="28"> | [Hub](https://github.com/pvtarget-glitch/Bazaltix-Hub) | Управление приложениями / Application management | [Planned](https://github.com/pvtarget-glitch/Bazaltix-Hub/blob/main/ROADMAP.md) |
-| <img src="ui/icons/flow.svg" alt="Flow" width="28"> | [Flow](https://github.com/pvtarget-glitch/Bazaltix-Flow) | Автоматизация / Workflow automation | [Planned](https://github.com/pvtarget-glitch/Bazaltix-Flow/blob/main/ROADMAP.md) |
+| <img src="ui/icons/crm.svg" alt="CRM" width="28"> | [CRM](https://github.com/pvtarget-glitch/Bazaltix-CRM) | Клиенты и заказы / Customers and orders | [Stable 1.0.0](https://github.com/pvtarget-glitch/Bazaltix-CRM/releases/tag/v1.0.0) · main 1.1.0-beta.7 |
+| <img src="ui/icons/forms.svg" alt="Forms" width="28"> | [Forms](https://github.com/pvtarget-glitch/Bazaltix-Forms) | Формы и ответы / Forms and surveys | [Preview](https://github.com/pvtarget-glitch/Bazaltix-Forms/blob/main/ROADMAP.md) |
+| <img src="ui/icons/docs.svg" alt="Docs" width="28"> | [Docs](https://github.com/pvtarget-glitch/Bazaltix-Docs) | Документы и шаблоны / Document generation | [Preview](https://github.com/pvtarget-glitch/Bazaltix-Docs/blob/main/ROADMAP.md) |
+| <img src="ui/icons/desk.svg" alt="Desk" width="28"> | [Desk](https://github.com/pvtarget-glitch/Bazaltix-Desk) | Поддержка клиентов / Customer support | [Preview](https://github.com/pvtarget-glitch/Bazaltix-Desk/blob/main/ROADMAP.md) |
+| <img src="ui/icons/portal.svg" alt="Portal" width="28"> | [Portal](https://github.com/pvtarget-glitch/Bazaltix-Portal) | Кабинет клиента / Client workspace | [Preview](https://github.com/pvtarget-glitch/Bazaltix-Portal/blob/main/ROADMAP.md) |
+| <img src="ui/icons/analytics.svg" alt="Analytics" width="28"> | [Analytics](https://github.com/pvtarget-glitch/Bazaltix-Analytics) | Аналитика сайтов / Web analytics | [Preview](https://github.com/pvtarget-glitch/Bazaltix-Analytics/blob/main/ROADMAP.md) |
+| <img src="ui/icons/monitor.svg" alt="Monitor" width="28"> | [Monitor](https://github.com/pvtarget-glitch/Bazaltix-Monitor) | Доступность сервисов / Uptime monitoring | [Preview](https://github.com/pvtarget-glitch/Bazaltix-Monitor/blob/main/ROADMAP.md) |
+| <img src="ui/icons/hub.svg" alt="Hub" width="28"> | [Hub](https://github.com/pvtarget-glitch/Bazaltix-Hub) | Управление приложениями / Application management | [Preview](https://github.com/pvtarget-glitch/Bazaltix-Hub/blob/main/ROADMAP.md) |
+| <img src="ui/icons/flow.svg" alt="Flow" width="28"> | [Flow](https://github.com/pvtarget-glitch/Bazaltix-Flow) | Автоматизация / Workflow automation | [Preview](https://github.com/pvtarget-glitch/Bazaltix-Flow/blob/main/ROADMAP.md) |
+| <img src="ui/icons/notify.svg" alt="Notify" width="28"> | [Notify](https://github.com/pvtarget-glitch/Bazaltix-Notify) | Уведомления Telegram и SMTP / Notification routing | [Preview 0.1.0](https://github.com/pvtarget-glitch/Bazaltix-Notify/blob/main/ROADMAP.md) |
 
 **Planned** означает, что опубликована концепция и пока нет установочной версии. Monitor ожидает отдельной оценки. Статусы обновляются вручную.
 
@@ -28,5 +29,5 @@ Each application has its own release cycle. Foundation supplies shared design as
 
 - Для учёта заказов достаточно CRM. Для публикации сайта достаточно CMS. [Существующий обмен заявками](docs/integrations.md) подключается отдельно.
 - For work orders, start with CRM. For a website, start with CMS. [Request delivery](docs/integrations.md) is optional.
-- Для будущих продуктов сценарии самостоятельной работы и связи указаны в каждом README. Открывайте название проекта для описания или Planned для плана работ.
-- For upcoming applications, select the project name to read about standalone use and optional integrations. Select Planned for the development checklist.
+- Для автоматизаций подключите Flow → Notify. Оба приложения можно установить отдельно.
+- Use Flow → Notify for routed notifications. Both applications work independently.
