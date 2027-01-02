@@ -39,3 +39,5 @@ Each application has its own release cycle. Foundation supplies shared design as
 [Поиск в Hub](docs/integrations.md#поиск-по-приложениям) работает с CRM, Desk, Docs, Forms и CMS по отдельности и вместе.
 
 [Карточка клиента](docs/integrations.md#карточка-клиента) объединяет заказы CRM со связанными записями Desk, Docs, Forms и CMS.
+
+[Автоматизации](docs/integrations.md#автоматизации) можно редактировать в Hub и отдельно в Flow.
