@@ -32,4 +32,4 @@ Each application has its own release cycle. Foundation supplies shared design as
 - Для автоматизаций подключите Flow → Notify. Оба приложения можно установить отдельно.
 - Use Flow → Notify for routed notifications. Both applications work independently.
 
-Личный [центр уведомлений Hub](https://github.com/pvtarget-glitch/Bazaltix-Hub#центр-уведомлений) объединяет события Desk, Forms, Monitor, Flow и Notify по выбору пользователя.
+Личный [центр уведомлений Hub](https://github.com/pvtarget-glitch/Bazaltix-Hub#центр-уведомлений) объединяет события CRM, Docs, Portal, CMS, Analytics, Desk, Forms, Monitor, Flow и Notify по выбору пользователя.
