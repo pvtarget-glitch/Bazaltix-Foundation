@@ -37,3 +37,5 @@ Each application has its own release cycle. Foundation supplies shared design as
 [Рабочий стол Hub](docs/integrations.md#рабочий-стол) показывает личные назначения CRM и Desk, расписание и доступные приложения.
 
 [Поиск в Hub](docs/integrations.md#поиск-по-приложениям) работает с CRM, Desk, Docs, Forms и CMS по отдельности и вместе.
+
+[Карточка клиента](docs/integrations.md#карточка-клиента) объединяет заказы CRM со связанными записями Desk, Docs, Forms и CMS.
