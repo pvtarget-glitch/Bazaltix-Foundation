@@ -40,4 +40,4 @@ Each application has its own release cycle. Foundation supplies shared design as
 
 [Карточка клиента](docs/integrations.md#карточка-клиента) объединяет заказы CRM со связанными записями Desk, Docs, Forms и CMS.
 
-[Автоматизации](docs/integrations.md#автоматизации) можно редактировать в Hub и отдельно в Flow.
+[Автоматизации](docs/integrations.md#автоматизации) можно редактировать в Hub и отдельно в Flow. [Мастер сценариев](https://github.com/pvtarget-glitch/Bazaltix-Hub#мастер-сценариев) помогает проверить подключения до запуска.
