@@ -35,3 +35,5 @@ Each application has its own release cycle. Foundation supplies shared design as
 Личный [центр уведомлений Hub](https://github.com/pvtarget-glitch/Bazaltix-Hub#центр-уведомлений) объединяет события CRM, Docs, Portal, CMS, Analytics, Desk, Forms, Monitor, Flow и Notify по выбору пользователя.
 
 [Рабочий стол Hub](docs/integrations.md#рабочий-стол) показывает личные назначения CRM и Desk, расписание и доступные приложения.
+
+[Поиск в Hub](docs/integrations.md#поиск-по-приложениям) работает с CRM, Desk, Docs, Forms и CMS по отдельности и вместе.
