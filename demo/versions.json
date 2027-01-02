@@ -1,0 +1,57 @@
+{
+  "CRM": {
+    "port": 8080,
+    "version": "1.1.0-beta.13",
+    "commit": "8f8436349fc1a580aabaa9a20c7bf00813bac761"
+  },
+  "Forms": {
+    "port": 8090,
+    "version": "0.10.0",
+    "commit": "3f4047cf24196186b0f2a0097ccbf43c01bfef7c"
+  },
+  "Docs": {
+    "port": 8100,
+    "version": "0.7.0",
+    "commit": "0213c49c88edf82f4b4695b91149c650ed269fdc"
+  },
+  "Desk": {
+    "port": 8110,
+    "version": "0.12.0",
+    "commit": "1d05495882cf682192175d3e8e690f5d05fe7c2a"
+  },
+  "Portal": {
+    "port": 8120,
+    "version": "0.6.1",
+    "commit": "5bee76c8dcba7e20b37b416a21a6000b23abf138"
+  },
+  "Analytics": {
+    "port": 8130,
+    "version": "0.5.0",
+    "commit": "261a2b42a3df774dc96dbc9e49751e4a7c84a467"
+  },
+  "Hub": {
+    "port": 8140,
+    "version": "0.31.0",
+    "commit": "a11d5f41621c1aace1a7f28f2025c26c1378cb08"
+  },
+  "Monitor": {
+    "port": 8150,
+    "version": "0.4.1",
+    "commit": "732319fc9ec051a495667f8e56ffee37d9cfb912"
+  },
+  "Flow": {
+    "port": 8160,
+    "version": "0.8.1",
+    "commit": "56f2ba75b6e7bcb931007921c942b3c7516b7bfd"
+  },
+  "Notify": {
+    "port": 8170,
+    "version": "0.5.1",
+    "commit": "f8caa994d3ca7785d51e47b53f096569221c0731"
+  },
+  "CMS": {
+    "port": 8180,
+    "version": "2.14.5",
+    "commit": "d3b1c93b85035c458be9e0faa26cd5dc4d29feaa"
+  }
+}

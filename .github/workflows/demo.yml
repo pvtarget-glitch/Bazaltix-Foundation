@@ -1,0 +1,22 @@
+name: Private demo smoke test
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "demo/*.py"
+      - "demo/versions.json"
+      - "demo/cms.*"
+      - ".github/workflows/demo.yml"
+permissions:
+  contents: read
+jobs:
+  compose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 demo/stand.py up
+      - run: python3 demo/stand.py status

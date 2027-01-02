@@ -1,0 +1,19 @@
+name: bazaltix-cms
+services:
+  cms:
+    image: bazaltix-demo-cms:2.14.5
+    network_mode: host
+    restart: unless-stopped
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    volumes:
+      - storage:/srv/site/storage
+      - uploads:/srv/site/public/uploads
+    healthcheck:
+      test: ["CMD", "php", "-r", "exit(str_contains((string)@file_get_contents('http://127.0.0.1:8180/admin'), 'Bazaltix CMS') ? 0 : 1);"]
+      interval: 30s
+      timeout: 5s
+      retries: 4
+volumes:
+  storage:
+  uploads:
