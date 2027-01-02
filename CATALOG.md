@@ -40,4 +40,6 @@ Each application has its own release cycle. Foundation supplies shared design as
 
 [Карточка клиента](docs/integrations.md#карточка-клиента) объединяет заказы CRM со связанными записями Desk, Docs, Forms и CMS.
 
+[Мастер Hub 0.27.0](https://github.com/pvtarget-glitch/Bazaltix-Hub#мастер-установки) устанавливает выбранные Compose-приложения и проверяет их запуск. Для самостоятельной установки Hub не требуется.
+
 [Автоматизации](docs/integrations.md#автоматизации) можно редактировать в Hub и отдельно в Flow. [Ключи интеграций](https://github.com/pvtarget-glitch/Bazaltix-Hub#ключи-интеграций) позволяют подключить выпуск документов и управлять общими ключами Flow. [Мастер сценариев](https://github.com/pvtarget-glitch/Bazaltix-Hub#мастер-сценариев) помогает проверить подключения до запуска.
