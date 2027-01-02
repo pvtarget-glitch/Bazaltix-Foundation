@@ -9,21 +9,21 @@ Each application has its own release cycle. Foundation supplies shared design as
 | Знак | Проект / Project | Назначение / Purpose | Статус / Status |
 | --- | --- | --- | --- |
 | — | [Foundation](https://github.com/pvtarget-glitch/Bazaltix-Foundation) | Компоненты и контракты / UI and contracts | Developer kit · 0.1.0 |
-| <img src="ui/icons/cms.svg" alt="CMS" width="28"> | [CMS](https://github.com/pvtarget-glitch/Bazaltix-CMS) | Сайты и публикации / Websites and publishing | Версия / Version 2.14.3 |
-| <img src="ui/icons/crm.svg" alt="CRM" width="28"> | [CRM](https://github.com/pvtarget-glitch/Bazaltix-CRM) | Клиенты и заказы / Customers and orders | [Stable 1.0.0](https://github.com/pvtarget-glitch/Bazaltix-CRM/releases/tag/v1.0.0) · main 1.1.0-beta.7 |
-| <img src="ui/icons/forms.svg" alt="Forms" width="28"> | [Forms](https://github.com/pvtarget-glitch/Bazaltix-Forms) | Формы и ответы / Forms and surveys | [Preview](https://github.com/pvtarget-glitch/Bazaltix-Forms/blob/main/ROADMAP.md) |
-| <img src="ui/icons/docs.svg" alt="Docs" width="28"> | [Docs](https://github.com/pvtarget-glitch/Bazaltix-Docs) | Документы и шаблоны / Document generation | [Preview](https://github.com/pvtarget-glitch/Bazaltix-Docs/blob/main/ROADMAP.md) |
-| <img src="ui/icons/desk.svg" alt="Desk" width="28"> | [Desk](https://github.com/pvtarget-glitch/Bazaltix-Desk) | Поддержка клиентов / Customer support | [Preview](https://github.com/pvtarget-glitch/Bazaltix-Desk/blob/main/ROADMAP.md) |
-| <img src="ui/icons/portal.svg" alt="Portal" width="28"> | [Portal](https://github.com/pvtarget-glitch/Bazaltix-Portal) | Кабинет клиента / Client workspace | [Preview](https://github.com/pvtarget-glitch/Bazaltix-Portal/blob/main/ROADMAP.md) |
-| <img src="ui/icons/analytics.svg" alt="Analytics" width="28"> | [Analytics](https://github.com/pvtarget-glitch/Bazaltix-Analytics) | Аналитика сайтов / Web analytics | [Preview](https://github.com/pvtarget-glitch/Bazaltix-Analytics/blob/main/ROADMAP.md) |
-| <img src="ui/icons/monitor.svg" alt="Monitor" width="28"> | [Monitor](https://github.com/pvtarget-glitch/Bazaltix-Monitor) | Доступность сервисов / Uptime monitoring | [Preview](https://github.com/pvtarget-glitch/Bazaltix-Monitor/blob/main/ROADMAP.md) |
-| <img src="ui/icons/hub.svg" alt="Hub" width="28"> | [Hub](https://github.com/pvtarget-glitch/Bazaltix-Hub) | Приложения и личная лента / Apps and personal inbox | [Preview](https://github.com/pvtarget-glitch/Bazaltix-Hub/blob/main/ROADMAP.md) |
-| <img src="ui/icons/flow.svg" alt="Flow" width="28"> | [Flow](https://github.com/pvtarget-glitch/Bazaltix-Flow) | Автоматизация / Workflow automation | [Preview](https://github.com/pvtarget-glitch/Bazaltix-Flow/blob/main/ROADMAP.md) |
-| <img src="ui/icons/notify.svg" alt="Notify" width="28"> | [Notify](https://github.com/pvtarget-glitch/Bazaltix-Notify) | Уведомления Telegram и SMTP / Notification routing | [Preview 0.5.0](https://github.com/pvtarget-glitch/Bazaltix-Notify/blob/main/ROADMAP.md) |
+| <img src="ui/icons/cms.svg" alt="CMS" width="28"> | [CMS](https://github.com/pvtarget-glitch/Bazaltix-CMS) | Сайты и публикации / Websites and publishing | Версия / Version 2.14.5 |
+| <img src="ui/icons/crm.svg" alt="CRM" width="28"> | [CRM](https://github.com/pvtarget-glitch/Bazaltix-CRM) | Клиенты и заказы / Customers and orders | [Stable 1.0.0](https://github.com/pvtarget-glitch/Bazaltix-CRM/releases/tag/v1.0.0) · main 1.1.0-beta.13 |
+| <img src="ui/icons/forms.svg" alt="Forms" width="28"> | [Forms](https://github.com/pvtarget-glitch/Bazaltix-Forms) | Формы и ответы / Forms and surveys | [Preview 0.10.0](https://github.com/pvtarget-glitch/Bazaltix-Forms/blob/main/ROADMAP.md) |
+| <img src="ui/icons/docs.svg" alt="Docs" width="28"> | [Docs](https://github.com/pvtarget-glitch/Bazaltix-Docs) | Документы и шаблоны / Document generation | [Preview 0.7.0](https://github.com/pvtarget-glitch/Bazaltix-Docs/blob/main/ROADMAP.md) |
+| <img src="ui/icons/desk.svg" alt="Desk" width="28"> | [Desk](https://github.com/pvtarget-glitch/Bazaltix-Desk) | Поддержка клиентов / Customer support | [Preview 0.12.0](https://github.com/pvtarget-glitch/Bazaltix-Desk/blob/main/ROADMAP.md) |
+| <img src="ui/icons/portal.svg" alt="Portal" width="28"> | [Portal](https://github.com/pvtarget-glitch/Bazaltix-Portal) | Кабинет клиента / Client workspace | [Preview 0.6.1](https://github.com/pvtarget-glitch/Bazaltix-Portal/blob/main/ROADMAP.md) |
+| <img src="ui/icons/analytics.svg" alt="Analytics" width="28"> | [Analytics](https://github.com/pvtarget-glitch/Bazaltix-Analytics) | Аналитика сайтов / Web analytics | [Preview 0.5.0](https://github.com/pvtarget-glitch/Bazaltix-Analytics/blob/main/ROADMAP.md) |
+| <img src="ui/icons/monitor.svg" alt="Monitor" width="28"> | [Monitor](https://github.com/pvtarget-glitch/Bazaltix-Monitor) | Доступность сервисов / Uptime monitoring | [Preview 0.4.1](https://github.com/pvtarget-glitch/Bazaltix-Monitor/blob/main/ROADMAP.md) |
+| <img src="ui/icons/hub.svg" alt="Hub" width="28"> | [Hub](https://github.com/pvtarget-glitch/Bazaltix-Hub) | Приложения и личная лента / Apps and personal inbox | [Preview 0.31.0](https://github.com/pvtarget-glitch/Bazaltix-Hub/blob/main/ROADMAP.md) |
+| <img src="ui/icons/flow.svg" alt="Flow" width="28"> | [Flow](https://github.com/pvtarget-glitch/Bazaltix-Flow) | Автоматизация / Workflow automation | [Preview 0.8.1](https://github.com/pvtarget-glitch/Bazaltix-Flow/blob/main/ROADMAP.md) |
+| <img src="ui/icons/notify.svg" alt="Notify" width="28"> | [Notify](https://github.com/pvtarget-glitch/Bazaltix-Notify) | Уведомления Telegram и SMTP / Notification routing | [Preview 0.5.1](https://github.com/pvtarget-glitch/Bazaltix-Notify/blob/main/ROADMAP.md) |
 
-**Planned** означает, что опубликована концепция и пока нет установочной версии. Monitor ожидает отдельной оценки. Статусы обновляются вручную.
+[Закрытый демостенд](demo/README.md) · [Результаты проверок](demo/AUDIT.md)
 
-**Planned** means that a proposal is available and no installable build has been released. Monitor is awaiting separate evaluation. Statuses are maintained manually.
+The [demo manifest](demo/versions.json) pins a specific commit for each of the 11 applications.
 
 ## Как выбрать / Choosing a product
 

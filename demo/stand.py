@@ -40,7 +40,7 @@ def request(app, path, body=None, token=None):
 def run(*args, cwd=None, stdin=None, quiet=False):
     result = sp.run(args, cwd=cwd, input=stdin, text=True, check=True,
                     stdout=sp.PIPE if quiet else None,
-                    umask=0o022 if args[0]=="git" else 0o077)
+                    umask=0o022 if args[0] in ("git","tar") else 0o077)
     return result.stdout.strip() if quiet else None
 
 
@@ -55,7 +55,9 @@ def check():
         if not shutil.which(cmd):
             raise RuntimeError("Нет программы " + cmd)
     run("docker", "compose", "version")
-    run("docker", "buildx", "version")
+    run(*CMS, "config", "--quiet")
+    if sp.run(["docker","buildx","version"],stdout=sp.DEVNULL,stderr=sp.DEVNULL).returncode:
+        print("Buildx не найден. Проверьте поддержку сборки в установленном Compose.")
     engine = run("docker", "info", "--format", "{{json .}}", quiet=True)
     info = json.loads(engine)
     host = run("docker", "context", "inspect", "--format", "{{.Endpoints.docker.Host}}", quiet=True)
@@ -115,7 +117,10 @@ def credential(name):
 
 
 def seed_crm():
-    if not request("CRM","/api/auth/setup")["firstRun"]:
+    setup=request("CRM","/api/auth/setup")
+    if not setup["firstRun"]:
+        if setup["registrationOpen"]:
+            raise RuntimeError("Регистрация CRM открыта. Проверьте ALLOW_REGISTRATION.")
         return
     owner = request("CRM","/api/auth/register",dict(
         email=OWNER, password=credential("CRM"), name="Демо", organization="Мастерская", language="ru",
