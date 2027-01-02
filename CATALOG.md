@@ -17,9 +17,9 @@ Each application has its own release cycle. Foundation supplies shared design as
 | <img src="ui/icons/portal.svg" alt="Portal" width="28"> | [Portal](https://github.com/pvtarget-glitch/Bazaltix-Portal) | Кабинет клиента / Client workspace | [Preview](https://github.com/pvtarget-glitch/Bazaltix-Portal/blob/main/ROADMAP.md) |
 | <img src="ui/icons/analytics.svg" alt="Analytics" width="28"> | [Analytics](https://github.com/pvtarget-glitch/Bazaltix-Analytics) | Аналитика сайтов / Web analytics | [Preview](https://github.com/pvtarget-glitch/Bazaltix-Analytics/blob/main/ROADMAP.md) |
 | <img src="ui/icons/monitor.svg" alt="Monitor" width="28"> | [Monitor](https://github.com/pvtarget-glitch/Bazaltix-Monitor) | Доступность сервисов / Uptime monitoring | [Preview](https://github.com/pvtarget-glitch/Bazaltix-Monitor/blob/main/ROADMAP.md) |
-| <img src="ui/icons/hub.svg" alt="Hub" width="28"> | [Hub](https://github.com/pvtarget-glitch/Bazaltix-Hub) | Управление приложениями / Application management | [Preview](https://github.com/pvtarget-glitch/Bazaltix-Hub/blob/main/ROADMAP.md) |
+| <img src="ui/icons/hub.svg" alt="Hub" width="28"> | [Hub](https://github.com/pvtarget-glitch/Bazaltix-Hub) | Приложения и личная лента / Apps and personal inbox | [Preview](https://github.com/pvtarget-glitch/Bazaltix-Hub/blob/main/ROADMAP.md) |
 | <img src="ui/icons/flow.svg" alt="Flow" width="28"> | [Flow](https://github.com/pvtarget-glitch/Bazaltix-Flow) | Автоматизация / Workflow automation | [Preview](https://github.com/pvtarget-glitch/Bazaltix-Flow/blob/main/ROADMAP.md) |
-| <img src="ui/icons/notify.svg" alt="Notify" width="28"> | [Notify](https://github.com/pvtarget-glitch/Bazaltix-Notify) | Уведомления Telegram и SMTP / Notification routing | [Preview 0.4.0](https://github.com/pvtarget-glitch/Bazaltix-Notify/blob/main/ROADMAP.md) |
+| <img src="ui/icons/notify.svg" alt="Notify" width="28"> | [Notify](https://github.com/pvtarget-glitch/Bazaltix-Notify) | Уведомления Telegram и SMTP / Notification routing | [Preview 0.5.0](https://github.com/pvtarget-glitch/Bazaltix-Notify/blob/main/ROADMAP.md) |
 
 **Planned** означает, что опубликована концепция и пока нет установочной версии. Monitor ожидает отдельной оценки. Статусы обновляются вручную.
 
@@ -31,3 +31,5 @@ Each application has its own release cycle. Foundation supplies shared design as
 - For work orders, start with CRM. For a website, start with CMS. [Request delivery](docs/integrations.md) is optional.
 - Для автоматизаций подключите Flow → Notify. Оба приложения можно установить отдельно.
 - Use Flow → Notify for routed notifications. Both applications work independently.
+
+Личный [центр уведомлений Hub](https://github.com/pvtarget-glitch/Bazaltix-Hub#центр-уведомлений) объединяет события Desk, Forms, Monitor, Flow и Notify по выбору пользователя.
